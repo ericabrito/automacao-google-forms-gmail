@@ -15,4 +15,7 @@ Fluxo de automação desenvolvido no **Make** para capturar respostas de um form
 2. Acesse sua conta no [Make](https://make.com) e crie um novo cenário
 3. No menu inferior (três pontinhos `...`), clique em **Importar projeto** (*Import Blueprint*).
 4. Selecione o arquivo `.json` baixado e configure suas conexões (Google Forms, Sheets e Gmail).
+
+5. <img width="632" height="316" alt="image" src="https://github.com/user-attachments/assets/7bf676d3-57dd-4084-a608-cfebe49547ad" />
+
   
